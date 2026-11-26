@@ -1,0 +1,201 @@
+repeticao,modelo,consulta_track_id,consulta_track_name,consulta_artists,consulta_popularity,posicao_original,posicao_apos_ordenacao_ponderada,recomendacao_track_id,recomendacao_track_name,recomendacao_artists,distancia
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,4,1,1u8c2t2Cy7UBoG4ArRcF5g,Blank Space,Taylor Swift,2.609482144524913
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,10,2,1iZLpuGMr4tn1F5bZu32Kb,Bijlee Bijlee,Harrdy Sandhu,2.751923703772
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,7,3,326eZ9C7qpDj6NSsEiKvoW,Compulsory,Gur Sidhu;Kaptaan,2.674209461686441
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,8,4,6qZyM6JV8ohLC4S2EL5sFh,Barbaadiyan,Sachet Tandon;Nikhita Gandhi;Madhubanti Bagchi;Sachin-Jigar,2.695105118363053
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,3,5,0oukMLKedsqQ3ltnI2daRO,Haaye Oye (feat. Ash King),QARAN;Ash King,2.5854945634532753
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,2,6,5e08a8D8T3z4LDXbUIjxKQ,Wait a Minute!,WILLOW,2.5479629707904343
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,6,7,2eAvDnpXP5W0cVtiI0PUxV,Dandelions,Ruth B.,2.6655384169853047
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,1,8,2K87XMYnUMqLcX3zvtAF4G,Drag Me Down,One Direction,2.2960098704894185
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,9,9,4cluDES4hQEUhmXj6TXkSo,What Makes You Beautiful,One Direction,2.7184686041263126
+1,NearestNeighbors,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,5,10,7qiZfU4dY1lWllzX7mPBI3,Shape of You,Ed Sheeran,2.6124745636191187
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,8,1,4cluDES4hQEUhmXj6TXkSo,What Makes You Beautiful,One Direction,2.7184686041263104
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,4,2,1u8c2t2Cy7UBoG4ArRcF5g,Blank Space,Taylor Swift,2.6094821445249132
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,10,3,4jPy3l0RUwlUI9T5XHBW2m,Mood (feat. iann dior),24kGoldn;iann dior,2.8180438008675623
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,9,4,1iZLpuGMr4tn1F5bZu32Kb,Bijlee Bijlee,Harrdy Sandhu,2.751923703771999
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,6,5,326eZ9C7qpDj6NSsEiKvoW,Compulsory,Gur Sidhu;Kaptaan,2.674209461686441
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,1,6,2K87XMYnUMqLcX3zvtAF4G,Drag Me Down,One Direction,2.2960098704894185
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,3,7,0oukMLKedsqQ3ltnI2daRO,Haaye Oye (feat. Ash King),QARAN;Ash King,2.5854945634532753
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,2,8,5e08a8D8T3z4LDXbUIjxKQ,Wait a Minute!,WILLOW,2.547962970790435
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,5,9,7qiZfU4dY1lWllzX7mPBI3,Shape of You,Ed Sheeran,2.6124745636191187
+1,KMeans,3rmo8F54jFF8OgYsqTxm5d,Bad Habits,Ed Sheeran,88,7,10,6qZyM6JV8ohLC4S2EL5sFh,Barbaadiyan,Sachet Tandon;Nikhita Gandhi;Madhubanti Bagchi;Sachin-Jigar,2.695105118363053
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,8,1,0nS2xf6yooLnSAthClLCDi,If You Had My Love (Kav Verhouzer Remix),TWOPILOTS;De Hofnar;Kav Verhouzer,1.6284127506056385
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,10,2,6PrB4KpvuoYWtwjPC5a44S,Balader,Soolking;Niska,1.6427512975300205
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,3,3,0BD9boQC7jUTWkAoib4Z0d,Meleğim,Soolking;Dadju,1.329264336772764
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,4,4,1zyUz3eZ3sytdaR9lfW17q,Écoute Chérie,Vendredi sur Mer,1.4746802667590855
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,5,5,6YWjskKykdPsBuiTBOg1VK,Δ. Dieu ne ment jamais,Damso,1.5273964440017602
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,1,6,7j56bK7gq6iV7zsD6lbP4J,Elle est bonne sa mère,Vegedream;Ninho,1.1419322881305385
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,2,7,656vbT8JKkVx7g1yG12L89,Avec Toi,OBOY,1.2365572545981958
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,7,8,4DN8e56DFCEXISA8Uqz5Pw,No Me Ama,Lucenzo,1.606883886184571
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,6,9,6Y7SslHFxMnUTAXqbQkAAN,Askim,Soolking;Reynmen,1.5507966285285657
+2,NearestNeighbors,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,9,10,6hzi3AGB39FjxFqcjgbWs7,Deux frères,PNL,1.6371471647145328
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,4,1,1zyUz3eZ3sytdaR9lfW17q,Écoute Chérie,Vendredi sur Mer,1.4746802667590855
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,9,2,6hzi3AGB39FjxFqcjgbWs7,Deux frères,PNL,1.6371471647145317
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,7,3,4DN8e56DFCEXISA8Uqz5Pw,No Me Ama,Lucenzo,1.606883886184571
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,2,4,656vbT8JKkVx7g1yG12L89,Avec Toi,OBOY,1.2365572545981958
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,8,5,0nS2xf6yooLnSAthClLCDi,If You Had My Love (Kav Verhouzer Remix),TWOPILOTS;De Hofnar;Kav Verhouzer,1.6284127506056385
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,6,6,6Y7SslHFxMnUTAXqbQkAAN,Askim,Soolking;Reynmen,1.5507966285285657
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,3,7,0BD9boQC7jUTWkAoib4Z0d,Meleğim,Soolking;Dadju,1.329264336772764
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,1,8,7j56bK7gq6iV7zsD6lbP4J,Elle est bonne sa mère,Vegedream;Ninho,1.1419322881305385
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,10,9,6PrB4KpvuoYWtwjPC5a44S,Balader,Soolking;Niska,1.64275129753002
+2,KMeans,6OZwia8loN0aPS0vTvsBjR,TOUT VA BIEN (feat. Ninho & Naps),Alonzo;Ninho;Naps,79,5,10,6YWjskKykdPsBuiTBOg1VK,Δ. Dieu ne ment jamais,Damso,1.5273964440017596
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,2,1,7fBv7CLKzipRk6EC6TWHOB,The Hills,The Weeknd,1.8750502728742966
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,1,2,09mEdoA6zrmBPgTEN5qXmN,Call Out My Name,The Weeknd,1.852914232565299
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,9,3,6qZyM6JV8ohLC4S2EL5sFh,Barbaadiyan,Sachet Tandon;Nikhita Gandhi;Madhubanti Bagchi;Sachin-Jigar,2.449100236167332
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,7,4,2K87XMYnUMqLcX3zvtAF4G,Drag Me Down,One Direction,2.3660064764496656
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,8,5,6Xh1mVYnEauD71lkhLfAz2,She's The One,JERRY;Devilo,2.406705584010747
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,6,6,3fVnlF4pGqWI9flVENcT28,Wildest Dreams,Taylor Swift,2.3614000627379856
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,4,7,5QO79kh1waicV47BqGRL3g,Save Your Tears,The Weeknd,2.110152094172442
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,5,8,1R0a2iXumgCiFb7HEZ7gUE,Don’t Blame Me,Taylor Swift,2.356056295166148
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,3,9,0VjIjW4GlUZAMYd2vXMi3b,Blinding Lights,The Weeknd,1.9970860718652452
+3,NearestNeighbors,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,10,10,5O9jxRlG72h1sYxtqWwUcF,Shiddat Title Track,Manan Bhardwaj,2.5196551761022064
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,7,1,5O9jxRlG72h1sYxtqWwUcF,Shiddat Title Track,Manan Bhardwaj,2.5196551761022064
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,4,2,1R0a2iXumgCiFb7HEZ7gUE,Don’t Blame Me,Taylor Swift,2.356056295166148
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,6,3,6Xh1mVYnEauD71lkhLfAz2,She's The One,JERRY;Devilo,2.406705584010747
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,9,4,2eAvDnpXP5W0cVtiI0PUxV,Dandelions,Ruth B.,2.5744354366110405
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,5,5,3fVnlF4pGqWI9flVENcT28,Wildest Dreams,Taylor Swift,2.361400062737986
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,3,6,0VjIjW4GlUZAMYd2vXMi3b,Blinding Lights,The Weeknd,1.997086071865247
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,2,7,7fBv7CLKzipRk6EC6TWHOB,The Hills,The Weeknd,1.8750502728742977
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,1,8,09mEdoA6zrmBPgTEN5qXmN,Call Out My Name,The Weeknd,1.8529142325652999
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,8,9,4nVBt6MZDDP6tRVdQTgxJg,Story of My Life,One Direction,2.5391608550615
+3,KMeans,2Ch7LmS7r2Gy2kc64wv3Bz,Die For You,The Weeknd,88,10,10,6DefzsWqnwrFrmNVnJxWkS,Jo Tu Na Mila,Asim Azhar,2.6415468519804985
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,2,1,2kOH2QZB7F7I1iVXqwKuBF,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,2.334659138865272
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,5,2,1Nr46gjiP50uPsz30gYhAd,"Thenmozhi (From ""Thiruchitrambalam"")",Santhosh Narayanan;Anirudh Ravichander,3.571160113088579
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,9,3,4GhSwI5NSgEVKWbfmf8HyO,Mayakkama Kalakkama,Dhanush;Anirudh Ravichander,4.021465002969075
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,3,4,4nX9XlGazE4EkOJQyrT64j,Rendu Raaja,Yuvan Shankar Raja;Dhanush,3.508100239585152
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,1,5,0GavMn9kjiQk1yI6118jEY,Megham Karukatha,Dhanush;Anirudh Ravichander,2.245257142070187
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,6,6,7gXkeV2BHU3eLOMtsWs6nz,Kodi Aruvi,Sean Roldan;Pradeep Kumar;Nithyashree Venkataramanan,3.734131486964804
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,7,7,4qRcjFkFqSpLBzcbLDt7HL,Ambarsariya,Sona Mohapatra,3.9301366709295884
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,8,8,3eFoAIpRrhGCEISQxnoNFI,Madura Veeran,Yuvan Shankar Raja;Aditi Shankar,3.995190402002201
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,10,9,6EB454nVg2u6sbeCvWAPej,"Yaanji - From ""Vikram Vedha""",Sam C.S.;Anirudh Ravichander;Shakthisree Gopalan,4.0221339599934565
+4,NearestNeighbors,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,4,10,1pean7zvZUqcWZaUucH63f,"Thaai Kelavi (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,3.5375918742284425
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,7,1,3CsMijWZuND9wiLCJOOIPy,"Thattaan Thattaan - From ""Karnan""",Santhosh Narayanan;Dhanush;Meenakshi Elayaraja,4.260877732808455
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,4,2,2tva3nN2kQhBjHMC7Zlty6,Deewana Kar Raha Hai,Javed Ali,4.2423019917651885
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,9,3,3yV2c3cYhkAwSsxAq6nRiv,Mann Mera,Gajendra Verma,4.31980066062016
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,2,4,4Dvkj6JhhA12EX05fT7y2e,As It Was,Harry Styles,4.227364463523552
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,1,5,4CGBTtlrjZj7ydpV52cgB4,Maula Mere Maula,Roop Kumar Rathod,4.119332117683839
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,3,6,2IoZMG3RqiTmsy7Li3zGFg,"Mere Sohneya (From ""Kabir Singh"")",Sachet Tandon;Parampara Tandon;Sachet-Parampara,4.2379403482568865
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,8,7,5O9jxRlG72h1sYxtqWwUcF,Shiddat Title Track,Manan Bhardwaj,4.294245425428904
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,6,8,4LRPiXqCikLlN15c3yImP7,As It Was,Harry Styles,4.249923220847358
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,5,9,7sJQv0LRPgM2xCkkdWOlyj,Mere Sohneya,Sachet Tandon;Parampara Tandon,4.245440248656136
+4,KMeans,6TQS7URegxmcb8tTNpoXzi,"Megham Karukatha (From ""Thiruchitrambalam"")",Dhanush;Anirudh Ravichander,80,10,10,2X45nVBeYzmDlrXji9Av0Q,"Love, Maybe",MeloMance,4.320621001171454
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,2,1,0X1sqQ652p1sceKM2nJlIJ,Runaway,Bon Jovi,1.4509061650975232
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,7,2,1g0SlTCGN9j3OicWHfSKEn,the WORLD,Nightmare,2.4629301148154967
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,4,3,0vTKR5TQD03kASmEGlyDF3,In These Arms,Bon Jovi,1.9844436245820398
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,5,4,0v1XpBHnsbkCn7iJ9Ucr1l,It's My Life,Bon Jovi,2.2705122565410867
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,3,5,06Zz2l7cVTCTgCNDe1bnEF,Have A Nice Day,Bon Jovi,1.7131966822704752
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,8,6,1ShQlzjMz0XkaHt5CgMpBs,the WORLD,Nightmare;DEATH NOTE デスノート,2.5200432540318216
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,6,7,37ZJ0p5Jm13JPevGcx4SkF,Livin' On A Prayer,Bon Jovi,2.270857492448524
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,1,8,72hcFp4tYkd3dbNA9dZ3Pv,Bad Medicine,Bon Jovi,1.1904647142869045
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,9,9,1fr92Vupmcs2vgLMFVQ7rd,In the Shadows,The Rasmus,2.5284370406761925
+5,NearestNeighbors,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,10,10,5XW4BwCrfYpci5zMbJxs4N,Do Ya Wanna Taste It,Wig Wam,2.572355622039143
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,9,1,5z6xHjCZr7a7AIcy8sPBKy,Smooth Criminal,Alien Ant Farm,2.942364467651454
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,6,2,5XW4BwCrfYpci5zMbJxs4N,Do Ya Wanna Taste It,Wig Wam,2.5723556220391424
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,2,3,37ZJ0p5Jm13JPevGcx4SkF,Livin' On A Prayer,Bon Jovi,2.270857492448523
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,10,4,28IEbk5a7twNTbUEvWslUb,Paralyzer,Finger Eleven,2.9818569980865584
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,7,5,5rX6C5QVvvZB7XckETNych,All Summer Long,Kid Rock,2.593856806802091
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,5,6,1fr92Vupmcs2vgLMFVQ7rd,In the Shadows,The Rasmus,2.528437040676193
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,3,7,1g0SlTCGN9j3OicWHfSKEn,the WORLD,Nightmare,2.4629301148154976
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,1,8,72hcFp4tYkd3dbNA9dZ3Pv,Bad Medicine,Bon Jovi,1.1904647142869045
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,4,9,1ShQlzjMz0XkaHt5CgMpBs,the WORLD,Nightmare;DEATH NOTE デスノート,2.520043254031821
+5,KMeans,0rmGAIH9LNJewFw7nKzZnc,You Give Love A Bad Name,Bon Jovi,82,8,10,2gSVKxPDww9Eep5rdvtdem,My Way,Limp Bizkit,2.7834308438363404
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,5,1,2cXeLEN1eguDzERP5csBUs,La Curiosidad (feat. Myke Towers) - Mixed,Jay Wheeler;DJ Nelson;Myke Towers,2.06054483067733
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,2,2,2L95U6syP0bV3fkYYOzmiW,La Mamá de la Mamá,El Alfa;Chael Produciendo;CJ;El Cherry Scom,1.6312539882582784
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,4,3,4HYDUMY0xSpeBr0AMY9cUz,La Curiosidad,Jay Wheeler;DJ Nelson;Myke Towers,2.04033525430901
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,7,4,6De0lHrwBfPfrhorm9q1Xl,Me Rehúso,Danny Ocean,2.0878230547269614
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,1,5,3VvA1wSxukMLsvXoXtlwWx,Hecha Pa' Mi,Boza,1.4954301334274882
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,10,6,2gdBsRfuWGwJwe3X5XwZuI,La Copa,Ozuna,2.1583408127819554
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,8,7,6AizmGCrFRQHru1Qf8WKoJ,Ande Con Quien Ande,Myke Towers;Jhay Cortez,2.1252590013273367
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,9,8,774Vy9sPhpePjj0B7WHaG2,Prrrum,Cosculluela,2.1299894218503326
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,3,9,1G7vCwBCxeTe8fB0EGMDdq,23 (With Ape Drums),Randy;Ape Drums,1.8928940923712152
+6,NearestNeighbors,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,6,10,6ifUES3keWjwXgae8pXI3o,Me Rehúso,Danny Ocean,2.075915490880391
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,6,1,6ifUES3keWjwXgae8pXI3o,Me Rehúso,Danny Ocean,2.075915490880391
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,7,2,6De0lHrwBfPfrhorm9q1Xl,Me Rehúso,Danny Ocean,2.0878230547269614
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,1,3,3VvA1wSxukMLsvXoXtlwWx,Hecha Pa' Mi,Boza,1.4954301334274858
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,4,4,4HYDUMY0xSpeBr0AMY9cUz,La Curiosidad,Jay Wheeler;DJ Nelson;Myke Towers,2.04033525430901
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,2,5,2L95U6syP0bV3fkYYOzmiW,La Mamá de la Mamá,El Alfa;Chael Produciendo;CJ;El Cherry Scom,1.6312539882582795
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,8,6,6AizmGCrFRQHru1Qf8WKoJ,Ande Con Quien Ande,Myke Towers;Jhay Cortez,2.1252590013273385
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,5,7,2cXeLEN1eguDzERP5csBUs,La Curiosidad (feat. Myke Towers) - Mixed,Jay Wheeler;DJ Nelson;Myke Towers,2.06054483067733
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,3,8,1G7vCwBCxeTe8fB0EGMDdq,23 (With Ape Drums),Randy;Ape Drums,1.8928940923712172
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,9,9,774Vy9sPhpePjj0B7WHaG2,Prrrum,Cosculluela,2.129989421850331
+6,KMeans,4SSbtLDkepeOHAckM1FCBP,LOS APARATOS,El Alfa;Noriel;Trueno,82,10,10,2gdBsRfuWGwJwe3X5XwZuI,La Copa,Ozuna,2.158340812781957
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,2,1,6d4FWjx72iuRWzn1HwywLK,Colors,Black Pumas,1.96264585825549
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,10,2,7kRKlFCFLAUwt43HWtauhX,LOST IN PARADISE,ALI;AKLO,2.2862504283648826
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,6,3,3Zcv9IeYgCvEhxFTfsduaQ,Lil Boat,88GLAM,2.103499630298584
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,4,4,3OnCuJmMGAGCu59ixJnMFK,Fake Friends,Joel Adams,2.0062636517641725
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,7,5,6y2Kaz9QI01XBKJ8mTb7Pf,Skin,Rag'n'Bone Man,2.1566906326727295
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,1,6,2kHcMUgIqU3t87wjoGhrd6,It Is What It Is,Jamie Miller,1.9508242000522407
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,9,7,2z7VITS30dBexE91V5QXWv,Sheesh!,Surfaces;Tai Verdes,2.2555660337993797
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,5,8,3FndTkMFKJuxYYl90ab1cF,Night After Night,Black Atlass,2.090854770460963
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,8,9,3ddNKnYpVx0uI8vcwbTQ5Y,Sheesh!,Surfaces;Tai Verdes,2.196167470643078
+7,NearestNeighbors,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,3,10,1xFkcJjWuLlq8CIymwSTw9,buzzkill,MOTHICA,1.9777319158970126
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,5,1,1IyD2Apaj1qmcIxzSjeTHl,Sleeping On My Left,GASHI,2.51591148358841
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,4,2,6y2Kaz9QI01XBKJ8mTb7Pf,Skin,Rag'n'Bone Man,2.1566906326727295
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,10,3,6qc5EODnUU7XX4zn8B4c89,Roses,GASHI,2.8736807355625156
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,6,4,3k64vNcgYPkETG7TNgpW4o,裸の勇者,Vaundy,2.5467842523216357
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,3,5,3OnCuJmMGAGCu59ixJnMFK,Fake Friends,Joel Adams,2.0062636517641717
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,2,6,6d4FWjx72iuRWzn1HwywLK,Colors,Black Pumas,1.9626458582554895
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,7,7,4FC7GMnGwYeAjuvC83Srbs,Dirty Diana - 2012 Remaster,Michael Jackson,2.604167578406069
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,8,8,6yop2w0gF1HdGGvgUXgMVg,FRZZN,OZZIE;Teflon Sega,2.6649428840977705
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,1,9,2kHcMUgIqU3t87wjoGhrd6,It Is What It Is,Jamie Miller,1.9508242000522402
+7,KMeans,5BKKy9fIJL5uM9fz1SnqyP,Chicago,Michael Jackson,80,9,10,3lUOzabhWYyRImRszpJGOU,CHAINSAW BLOOD,Vaundy,2.678198294164825
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,8,1,3CIyK1V4JEJkg02E4EJnDl,Enemy (with JID) - from the series Arcane League of Legends,Imagine Dragons;JID;Arcane;League of Legends,2.1498688205134475
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,9,2,6Tvzf3VEi16JMhAgOwdt2y,Birds,Imagine Dragons,2.181430910565219
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,1,3,54ipXppHLA8U4yqpOFTUhr,Bones,Imagine Dragons,0.914911183007273
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,5,4,7MXlTgQeo3IVlMpLnZuhxc,It's Time,Imagine Dragons,1.9695382691771464
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,2,5,0HqZX76SFLDz2aW8aiqi7G,Bones,Imagine Dragons,0.9179056930811563
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,7,6,1r9xUipOqoNwggBpENDsvJ,Enemy (with JID) - from the series Arcane League of Legends,Imagine Dragons;JID;Arcane;League of Legends,2.132225479582773
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,3,7,6Qn5zhYkTa37e91HC1D7lb,Whatever It Takes,Imagine Dragons,1.3182248993342218
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,6,8,7FdUvDkaE24o3FPIWTvzv2,Follow You,Imagine Dragons,2.0846636753842587
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,10,9,5yDL13y5giogKs2fSNf7sj,Glad You Came,The Wanted,2.316365241820889
+8,NearestNeighbors,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,4,10,213x4gsFDm04hSqIUkg88w,On Top Of The World,Imagine Dragons,1.7765196419241962
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,1,1,54ipXppHLA8U4yqpOFTUhr,Bones,Imagine Dragons,0.914911183007273
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,10,2,4HlFJV71xXKIGcU3kRyttv,"Hey, Soul Sister",Train,2.52791915178647
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,3,3,6Qn5zhYkTa37e91HC1D7lb,Whatever It Takes,Imagine Dragons,1.3182248993342238
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,2,4,0HqZX76SFLDz2aW8aiqi7G,Bones,Imagine Dragons,0.9179056930811582
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,7,5,3CIyK1V4JEJkg02E4EJnDl,Enemy (with JID) - from the series Arcane League of Legends,Imagine Dragons;JID;Arcane;League of Legends,2.1498688205134475
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,5,6,7MXlTgQeo3IVlMpLnZuhxc,It's Time,Imagine Dragons,1.9695382691771464
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,9,7,6FE2iI43OZnszFLuLtvvmg,Classic,MKTO,2.427215330766272
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,8,8,5UlnuulVAVmmesw4VzqHdG,Enemy - From the series Arcane League of Legends,Imagine Dragons;Arcane;League of Legends,2.383282344359709
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,4,9,213x4gsFDm04hSqIUkg88w,On Top Of The World,Imagine Dragons,1.776519641924195
+8,KMeans,0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,88,6,10,1r9xUipOqoNwggBpENDsvJ,Enemy (with JID) - from the series Arcane League of Legends,Imagine Dragons;JID;Arcane;League of Legends,2.132225479582775
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,3,1,3FAJ6O0NOHQV8Mc5Ri6ENp,Heartbreak Anniversary,Giveon,1.0143531219498159
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,5,2,3u947zydbp5jVgVNlaRgv4,Tere Bin Nahi Laage (Male Version),Uzair Jaswal,1.409438059250812
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,2,3,1ei3hzQmrgealgRKFxIcWn,In The Stars,Benson Boone,0.9247066078186934
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,10,4,53S98SFeRSxjd7F7eUnfAJ,Teri Hogaiyaan,Vishal Mishra,1.8677698990804938
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,1,5,5uCax9HTNlzGybIStD3vDh,Say You Won't Let Go,James Arthur,0.8794523983574546
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,4,6,3hUxzQpSfdDqwM3ZTFQY0K,august,Taylor Swift,1.4086607116879097
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,7,7,3jf5303mzzJ96O8xFTcEn4,"Mann Bharryaa 2.0 (From ""Shershaah"")",B Praak,1.793326687208351
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,9,8,3RiPr603aXAoi4GHyXx0uy,Hymn for the Weekend,Coldplay,1.8428774671714894
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,8,9,6TFESXMfJJWwccviaxGAMa,Humsafar,Akhil Sachdeva;Mansheel Gujral,1.8385669947303964
+9,NearestNeighbors,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,6,10,4xqrdfXkTW4T0RauPLv3WA,Heather,Conan Gray,1.513489874991866
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,9,1,53S98SFeRSxjd7F7eUnfAJ,Teri Hogaiyaan,Vishal Mishra,1.8677698990804938
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,8,2,6TFESXMfJJWwccviaxGAMa,Humsafar,Akhil Sachdeva;Mansheel Gujral,1.838566994730396
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,4,3,3hUxzQpSfdDqwM3ZTFQY0K,august,Taylor Swift,1.4086607116879084
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,2,4,1ei3hzQmrgealgRKFxIcWn,In The Stars,Benson Boone,0.9247066078186953
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,7,5,3jf5303mzzJ96O8xFTcEn4,"Mann Bharryaa 2.0 (From ""Shershaah"")",B Praak,1.79332668720835
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,5,6,3u947zydbp5jVgVNlaRgv4,Tere Bin Nahi Laage (Male Version),Uzair Jaswal,1.409438059250812
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,3,7,3FAJ6O0NOHQV8Mc5Ri6ENp,Heartbreak Anniversary,Giveon,1.0143531219498159
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,1,8,5uCax9HTNlzGybIStD3vDh,Say You Won't Let Go,James Arthur,0.8794523983574546
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,10,9,7oN0Wo7sCVvXPdpxoio3JM,Kali Kali Zulfon Ke (Lo-Fi),Madhur Sharma,1.9155750586399287
+9,KMeans,1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,85,6,10,4xqrdfXkTW4T0RauPLv3WA,Heather,Conan Gray,1.5134898749918648
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,10,1,3jVtllWS5CFFWLQng8sKsr,2 On (feat. ScHoolboy Q),Tinashe;ScHoolboy Q,2.3456659386500696
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,2,2,2wJ1eOCIBwoQiN7xQtrTAY,GROWING UP IS _____,Ruel,1.7228315281617856
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,1,3,3lIxtCaROdRDuTnNBDm3n2,She's My Collar (feat. Kali Uchis),Gorillaz;Kali Uchis,1.5895109843175739
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,8,4,3FtYbEfBqAlGO46NUDQSAt,Electric Feel,MGMT,2.295070592229458
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,3,5,5BCYtpbTyUQSMRwDVPb5wk,Dover Beach,Baby Queen,2.0717615241118423
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,4,6,6lKRMylSZMtA7EqPl0pcdI,Are You Satisfied?,MARINA,2.117778111276759
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,7,7,2pyjbGTpJCPjMYwCbdymiF,Dazed & Confused,Ruel,2.2843423681978963
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,9,8,1foMv2HQwfQ2vntFf9HFeG,Rhinestone Eyes,Gorillaz,2.344281869900883
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,5,9,64dLd6rVqDLtkXFYrEUHIU,New Gold (feat. Tame Impala and Bootie Brown),Gorillaz;Tame Impala;Bootie Brown,2.228984267683481
+10,NearestNeighbors,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,6,10,6y0VIRo9CyIIHBdlPklTl0,Villain,Bella Poarch,2.2778479190376117
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,8,1,1foMv2HQwfQ2vntFf9HFeG,Rhinestone Eyes,Gorillaz,2.344281869900883
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,10,2,4sNwdacKyi2S26WrRtNama,Oh No!,MARINA,2.3465770549729723
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,4,3,64dLd6rVqDLtkXFYrEUHIU,New Gold (feat. Tame Impala and Bootie Brown),Gorillaz;Tame Impala;Bootie Brown,2.2289842676834803
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,1,4,2wJ1eOCIBwoQiN7xQtrTAY,GROWING UP IS _____,Ruel,1.7228315281617856
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,2,5,5BCYtpbTyUQSMRwDVPb5wk,Dover Beach,Baby Queen,2.0717615241118423
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,5,6,6y0VIRo9CyIIHBdlPklTl0,Villain,Bella Poarch,2.2778479190376113
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,3,7,6lKRMylSZMtA7EqPl0pcdI,Are You Satisfied?,MARINA,2.117778111276759
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,9,8,3jVtllWS5CFFWLQng8sKsr,2 On (feat. ScHoolboy Q),Tinashe;ScHoolboy Q,2.3456659386500696
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,6,9,2pyjbGTpJCPjMYwCbdymiF,Dazed & Confused,Ruel,2.284342368197896
+10,KMeans,0q6LuUqGLUiCPP1cbdwFs3,On Melancholy Hill,Gorillaz,78,7,10,3FtYbEfBqAlGO46NUDQSAt,Electric Feel,MGMT,2.295070592229458

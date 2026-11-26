@@ -58,6 +58,7 @@ Também aceita uma função própria, mas costuma ficar bem mais lento.
 
 python
 nn = NearestNeighbors(metric="cosine", algorithm="brute")
+
 6. p (padrão: 2)
 
 Expoente da distância de Minkowski:

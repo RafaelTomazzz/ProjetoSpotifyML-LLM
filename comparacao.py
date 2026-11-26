@@ -1,10 +1,23 @@
+import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+from sklearn.metrics.pairwise import euclidean_distances
 
+
+POPULARIDADE_MINIMA = 80
+QUANTIDADE_MUSICAS_PROXIMAS = 5
 
 X = pd.read_csv("dataset/dataset_processado.csv")
 meta = pd.read_csv("dataset/dataset_meta.csv")
-df_generos = pd.read_csv("dataset/dataset.csv", usecols=["track_id", "track_genre"])
+popularidade_por_faixa = (
+    pd.read_csv(
+        "dataset/dataset.csv",
+        usecols=["track_id", "popularity"],
+    )
+    .drop_duplicates("track_id")
+    .set_index("track_id")["popularity"]
+)
 
 if len(X) != len(meta):
     raise ValueError(
@@ -12,61 +25,71 @@ if len(X) != len(meta):
         "quantidade de linhas e estar na mesma ordem."
     )
 
-generos_por_faixa = (
-    df_generos.groupby("track_id")["track_genre"]
-    .agg(lambda generos: tuple(sorted(generos.dropna().unique())))
-)
-meta["generos"] = meta["track_id"].map(generos_por_faixa)
+meta["popularity"] = meta["track_id"].map(popularidade_por_faixa)
+if meta["popularity"].isna().any():
+    raise ValueError("Não foi possível encontrar a popularidade de todas as faixas.")
 
-for k in (6, 8):
+faixas_populares = meta.index[
+    meta["popularity"] >= POPULARIDADE_MINIMA
+]
+if faixas_populares.empty:
+    raise ValueError(
+        f"Nenhuma faixa encontrada com popularidade >= {POPULARIDADE_MINIMA}."
+    )
+
+indice_escolhido = int(np.random.choice(faixas_populares.to_numpy()))
+faixa_escolhida = meta.iloc[indice_escolhido]
+
+print(
+    f"Faixa popular escolhida aleatoriamente "
+    f"(popularidade {int(faixa_escolhida['popularity'])}):"
+)
+print(f"{faixa_escolhida['track_name']} — {faixa_escolhida['artists']}")
+
+for quantidade_clusters in (6, 8):
     modelo = KMeans(
-        n_clusters=k,
+        n_clusters=quantidade_clusters,
         random_state=42,
-        n_init=3,
-        max_iter=100,
+        n_init=10,
         init="k-means++",
         algorithm="elkan",
     )
     modelo.fit(X)
 
-    resultado = meta.copy()
-    resultado["cluster"] = modelo.labels_
-    soma_maioria_generos = 0
-
-    print(f"\n{'=' * 60}\nRESULTADO PARA K = {k}\n{'=' * 60}")
-
-    for cluster_id in range(k):
-        grupo = resultado[resultado["cluster"] == cluster_id]
-        contagem_generos = grupo["generos"].explode().dropna().value_counts()
-
-        if contagem_generos.empty:
-            genero_dominante = "indisponível"
-            pureza = 0.0
-        else:
-            genero_dominante = contagem_generos.index[0]
-            quantidade_dominante = int(contagem_generos.iloc[0])
-            pureza = quantidade_dominante / len(grupo)
-            soma_maioria_generos += quantidade_dominante
-
-        print(
-            f"\nCluster {cluster_id} — {len(grupo)} músicas | "
-            f"gênero dominante: {genero_dominante} | "
-            f"pureza: {pureza:.1%}"
-        )
-
-        if not contagem_generos.empty:
-            top_generos = [
-                f"{genero} ({quantidade / len(grupo):.1%})"
-                for genero, quantidade in contagem_generos.head(5).items()
-            ]
-            print("Gêneros mais comuns: " + ", ".join(top_generos))
-
-        amostra = grupo.sample(n=min(10, len(grupo)), random_state=42)
-        print("Exemplos de músicas:")
-        print(amostra[["track_name", "artists"]].to_string(index=False))
-
-    pureza_global = soma_maioria_generos / len(resultado)
-    print(
-        f"\nPureza global para K={k}: {pureza_global:.1%} "
-        "(soma dos gêneros dominantes dos clusters / total de músicas)"
+    score = silhouette_score(
+        X,
+        modelo.labels_,
+        sample_size=min(5000, len(X)),
+        random_state=42,
     )
+    print(
+        f"\nSilhouette Score do modelo K-Means (k={quantidade_clusters}): "
+        f"{score:.4f}"
+    )
+
+    cluster_escolhido = modelo.labels_[indice_escolhido]
+    indices_cluster = np.flatnonzero(modelo.labels_ == cluster_escolhido)
+    indices_candidatos = indices_cluster[
+        indices_cluster != indice_escolhido
+    ]
+
+    print(f"\n5 faixas mais próximas no modelo K-Means (k={quantidade_clusters}):")
+    if len(indices_candidatos) == 0:
+        print("Não há outras faixas no mesmo cluster.")
+        continue
+
+    distancias = euclidean_distances(
+        X.iloc[indices_candidatos],
+        X.iloc[[indice_escolhido]],
+    ).ravel()
+    indices_mais_proximos = np.argsort(distancias)[
+        :QUANTIDADE_MUSICAS_PROXIMAS
+    ]
+
+    for posicao, indice_distancia in enumerate(indices_mais_proximos, start=1):
+        indice_faixa = indices_candidatos[indice_distancia]
+        faixa = meta.iloc[indice_faixa]
+        print(
+            f"{posicao}. {faixa['track_name']} — {faixa['artists']} "
+            f"(distância: {distancias[indice_distancia]:.3f})"
+        )
