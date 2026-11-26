@@ -106,7 +106,7 @@ preprocessador = ColumnTransformer(
         "padronizar": 1.0,
         "binarias": 1.0,
         "generos": 2.0,
-        "artists": 2.0,
+        "artists": 1.5,
     },
 )
 

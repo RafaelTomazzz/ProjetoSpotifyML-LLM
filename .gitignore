@@ -1,2 +1,4 @@
 dataset/dataset_processado.csv
 dataset/dataset_meta.csv
+joblibs/modelo_kmeans.joblib
+joblibs/modelo_neighbors.joblib

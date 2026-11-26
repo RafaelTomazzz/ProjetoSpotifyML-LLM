@@ -1,4 +1,4 @@
-from chat import Chat
+from model.chat import Chat
 
 chat = Chat(temperature=0.5)
 print(chat.responder("O que é aprendizado não supervisionado?"))
