@@ -1,3 +1,4 @@
+from collections import Counter
 from math import ceil
 from pathlib import Path
 
@@ -41,11 +42,6 @@ cols_usadas = cols_padronizar + cols_binarias + [
     col_language,
 ]
 
-quantidade_top_5_porcento = max(1, ceil(len(df_unico) * 0.05))
-artistas_mais_populares = df_unico.nlargest(
-    quantidade_top_5_porcento, "popularity"
-)["artists"]
-
 # Remove linhas com nulo apenas nas colunas usadas
 linhas_antes = len(df_unico)
 df_unico = df_unico.dropna(subset=cols_usadas)
@@ -70,12 +66,31 @@ def lista_generos(valor):
     # O valor já é uma lista de gêneros
     return list(valor)
 
+artistas_por_genero = {}
+for genero, faixas in df.groupby("track_genre"):
+    quantidade_top_5_porcento = max(1, ceil(len(faixas) * 0.05))
+    faixas_mais_populares = faixas.nlargest(
+        quantidade_top_5_porcento, "popularity"
+    )
+    frequencia_artistas = Counter()
+    for artistas in faixas_mais_populares["artists"].dropna():
+        frequencia_artistas.update(set(separar_artistas(artistas)))
+
+    artistas_por_genero[genero] = [
+        artista
+        for artista, _ in sorted(
+            frequencia_artistas.items(),
+            key=lambda item: (-item[1], item[0]),
+        )[:10]
+    ]
+
 vocabulario_artistas = sorted({
     artista
-    for artistas in artistas_mais_populares
-    for artista in separar_artistas(artistas)
+    for artistas in artistas_por_genero.values()
+    for artista in artistas
 })
-print("Artistas distintos entre as 5% músicas mais populares:", len(vocabulario_artistas))
+print("Artistas selecionados por gênero:", len(artistas_por_genero))
+print("Artistas distintos selecionados:", len(vocabulario_artistas))
 
 
 # Pipeline 1: padronização
@@ -102,12 +117,13 @@ pipeline_artists = Pipeline([
     ("multihot", CountVectorizer(
         analyzer=separar_artistas,
         binary=True,
+        lowercase=False,
         vocabulary={
             artista: indice
             for indice, artista in enumerate(vocabulario_artistas)
         },
     )),
-    ("svd", TruncatedSVD(n_components=300, random_state=42)),
+    ("svd", TruncatedSVD(n_components=200, random_state=42)),
 ])
 
 pipeline_binarias = Pipeline([

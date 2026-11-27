@@ -1,52 +1,66 @@
 
-from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 
-import fasttext
 import pandas as pd
+from lingua import LanguageDetectorBuilder
 
 BASE_DIR = Path(__file__).resolve().parent
 DATASET_DIR = BASE_DIR / "dataset"
 
-# Carrega o modelo uma única vez
-modelo = fasttext.load_model(str(BASE_DIR / "joblibs" / "lid.176.bin"))
+detector_idioma = LanguageDetectorBuilder.from_all_languages().build()
+
+
+@lru_cache(maxsize=None)
+def _identificar_idioma_cache(texto):
+    idioma = detector_idioma.detect_language_of(texto)
+    if idioma is None:
+        return "desconhecido"
+    codigo = idioma.iso_code_639_1
+    if codigo is None:
+        return "desconhecido"
+    return codigo.name.lower()
+
 
 def identificar_idioma(texto):
-    if pd.isna(texto) or not str(texto).strip():
+    if pd.isna(texto):
         return "desconhecido"
 
-    previsoes = modelo.f.predict(str(texto), 1, 0.0, "strict")
-
-    if not previsoes:
+    texto = str(texto).strip()
+    if not texto:
         return "desconhecido"
 
-    return previsoes[0][1].replace("__label__", "")
+    return _identificar_idioma_cache(texto)
 
 
 def identificar_idioma_faixa(artists, album_name, track_name):
-    idiomas = [
-        identificar_idioma(texto)
-        for texto in [*artists, album_name, track_name]
-    ]
-    idiomas_validos = [idioma for idioma in idiomas if idioma != "desconhecido"]
-
-    if not idiomas_validos:
-        return "desconhecido"
-
-    return Counter(idiomas_validos).most_common(1)[0][0]
+    texto_unico = " ".join(
+        str(texto).strip()
+        for texto in (track_name, artists, album_name)
+        if pd.notna(texto) and str(texto).strip()
+    )
+    return identificar_idioma(texto_unico)
 
 
 df = pd.read_csv(DATASET_DIR / "dataset.csv")
 df = df.loc[:, ~df.columns.str.startswith("Unnamed")]
 
-df["language"] = df.apply(
-    lambda row: identificar_idioma_faixa(
-        [row["artists"]] if pd.notna(row["artists"]) else [],
-        row["album_name"],
-        row["track_name"],
-    ),
-    axis=1,
-)
+idiomas_detectados = []
+total_linhas = len(df)
+
+for numero_linha, (artist, album_name, track_name) in enumerate(
+    zip(df["artists"], df["album_name"], df["track_name"]),
+    start=1,
+):
+    idioma = identificar_idioma_faixa(artist, album_name, track_name)
+    idiomas_detectados.append(idioma)
+    print(
+        f"Linha {numero_linha}/{total_linhas} concluida - "
+        f"idioma detectado: {idioma}",
+        flush=True,
+    )
+
+df["language"] = idiomas_detectados
 
 df.to_csv(DATASET_DIR / "dataset_com_language.csv", index=False)
 print("Coluna 'language' adicionada com sucesso ao dataset.")

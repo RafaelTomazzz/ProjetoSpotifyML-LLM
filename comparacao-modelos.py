@@ -16,37 +16,6 @@ PERCENTUAL_POPULAR = 0.01
 SEED = 42
 
 
-def ordenar_ponderado(
-    indices: np.ndarray,
-    distancias: np.ndarray,
-    gerador: np.random.Generator,
-) -> list[tuple[int, float, int]]:
-    """Ordena sem reposição, favorecendo faixas de menor distância."""
-    escala = float(distancias.max())
-    if escala == 0:
-        pesos = np.ones(len(distancias), dtype=float)
-    else:
-        pesos = np.exp(-distancias / escala)
-
-    posicoes_originais = np.arange(1, len(indices) + 1)
-    restantes = np.arange(len(indices))
-    ordem = []
-    while len(restantes):
-        probabilidades = pesos[restantes]
-        probabilidades = probabilidades / probabilidades.sum()
-        posicao = int(gerador.choice(restantes, p=probabilidades))
-        ordem.append(
-            (
-                int(indices[posicao]),
-                float(distancias[posicao]),
-                int(posicoes_originais[posicao]),
-            )
-        )
-        restantes = restantes[restantes != posicao]
-
-    return ordem
-
-
 def main() -> None:
     X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
     meta = pd.read_csv(DATASET_DIR / "dataset_meta.csv")
@@ -122,22 +91,7 @@ def main() -> None:
             ("NearestNeighbors", vizinhos_nn),
             ("KMeans", vizinhos_kmeans),
         ):
-            indices_vizinhos = np.array([indice for indice, _ in vizinhos])
-            distancias_vizinhos = np.array([distancia for _, distancia in vizinhos])
-            ordem_ponderada = ordenar_ponderado(
-                indices_vizinhos,
-                distancias_vizinhos,
-                gerador,
-            )
-
-            for posicao_ponderada, (
-                indice_faixa,
-                distancia,
-                posicao_original,
-            ) in enumerate(
-                ordem_ponderada,
-                start=1,
-            ):
+            for posicao, (indice_faixa, distancia) in enumerate(vizinhos, start=1):
                 faixa = meta.iloc[indice_faixa]
                 registros.append(
                     {
@@ -147,17 +101,25 @@ def main() -> None:
                         "consulta_track_name": faixa_consulta["track_name"],
                         "consulta_artists": faixa_consulta["artists"],
                         "consulta_popularity": int(faixa_consulta["popularity"]),
-                        "posicao_original": posicao_original,
-                        "posicao_apos_ordenacao_ponderada": posicao_ponderada,
+                        "posicao_recomendacao": posicao,
                         "recomendacao_track_id": faixa["track_id"],
                         "recomendacao_track_name": faixa["track_name"],
                         "recomendacao_artists": faixa["artists"],
+                        "recomendacao_language": faixa["language"],
                         "distancia": distancia,
                     }
                 )
 
     ARQUIVO_RESULTADOS.parent.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(registros).to_csv(ARQUIVO_RESULTADOS, index=False)
+    grupos = pd.DataFrame(registros).groupby(
+        ["repeticao", "modelo"],
+        sort=False,
+    )
+    with ARQUIVO_RESULTADOS.open("w", encoding="utf-8", newline="") as arquivo:
+        for indice_grupo, (_, grupo) in enumerate(grupos):
+            grupo.to_csv(arquivo, index=False, header=indice_grupo == 0)
+            if indice_grupo < grupos.ngroups - 1:
+                arquivo.write("\n")
     print(f"Experimento concluído: {K} faixas-semente, {K} vizinhas por modelo.")
     print(f"Resultados salvos em: {ARQUIVO_RESULTADOS}")
 

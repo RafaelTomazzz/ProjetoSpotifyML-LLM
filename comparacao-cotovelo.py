@@ -11,6 +11,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DATASET_DIR = BASE_DIR / "dataset"
 
 X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
+X = X.loc[:, ~X.columns.str.startswith("artists__")]
 meta = pd.read_csv(DATASET_DIR / "dataset_meta.csv")
 popularidade_por_faixa = (
     pd.read_csv(
@@ -36,7 +37,7 @@ for quantidade in quantidades_clusters:
         n_clusters=quantidade,
         random_state=42,
         n_init=3,
-        max_iter=300,
+        max_iter=1000,
         init="k-means++",
         algorithm="elkan",
     )
