@@ -1,11 +1,15 @@
+from pathlib import Path
+
 import pandas as pd
-from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 import matplotlib.pyplot as plt
 from matplotlib.ticker import StrMethodFormatter
 
-df = pd.read_csv("dataset/dataset.csv")
+BASE_DIR = Path(__file__).resolve().parent
+DATASET_DIR = BASE_DIR / "dataset"
+
+df = pd.read_csv(DATASET_DIR / "dataset_com_language.csv")
 
 musicas_por_genero = (
     df.groupby("track_genre")["track_id"]
@@ -17,7 +21,7 @@ print("Quantidade de músicas por gênero:")
 print(musicas_por_genero.to_string())
 print(f"\nQuantidade de gêneros existentes: {df['track_genre'].nunique(dropna=True)}")
 
-X = pd.read_csv("dataset/dataset_processado.csv")
+X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
 
 # Metodo do cotovelo para determinar número de grupos
 

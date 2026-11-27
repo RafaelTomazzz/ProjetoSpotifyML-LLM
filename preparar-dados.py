@@ -1,24 +1,22 @@
+from math import ceil
+from pathlib import Path
+
 import pandas as pd
 from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
-from sklearn.preprocessing import StandardScaler, FunctionTransformer
+from sklearn.decomposition import TruncatedSVD
+from sklearn.preprocessing import StandardScaler, FunctionTransformer, OneHotEncoder
 from sklearn.feature_extraction.text import CountVectorizer
 
-# Leitura
-df = pd.read_csv("dataset/dataset.csv")
+BASE_DIR = Path(__file__).resolve().parent
+DATASET_DIR = BASE_DIR / "dataset"
 
-# Diagnóstico de duplicatas
-print("Linhas com track_id repetido:", df.duplicated(subset="track_id").sum())
-print("track_id únicos:", df["track_id"].nunique(), "de", len(df))
-print("Linhas 100% idênticas:", df.duplicated().sum())
-print("Gêneros por faixa:")
-print(df.groupby("track_id")["track_genre"].nunique().value_counts())
+# Leitura
+df = pd.read_csv(DATASET_DIR / "dataset_com_language.csv")
 
 # Colunas que devem ser iguais entre as cópias de um mesmo track_id
 cols_conferir = ["popularity", "explicit", "tempo"]
 variacao = df.groupby("track_id")[cols_conferir].nunique()
-print("Faixas com valores diferentes entre cópias:")
-print((variacao > 1).sum())
 
 # Agrupa os gêneros de cada faixa em uma lista
 generos_por_faixa = (
@@ -36,11 +34,17 @@ cols_padronizar = ["popularity", "tempo", "danceability", "energy", "loudness", 
 cols_binarias = ["explicit", "mode"]
 col_generos = "track_genres"
 col_artistas = "artists"
-cols_usadas = cols_padronizar + cols_binarias + [col_generos, col_artistas]
+col_language = "language"
+cols_usadas = cols_padronizar + cols_binarias + [
+    col_generos,
+    col_artistas,
+    col_language,
+]
 
-# Colunas com valores vazios (apenas as que entram no pipeline)
-print("Colunas com valores vazios:")
-print(df_unico[cols_usadas].isnull().sum()[lambda s: s > 0])
+quantidade_top_5_porcento = max(1, ceil(len(df_unico) * 0.05))
+artistas_mais_populares = df_unico.nlargest(
+    quantidade_top_5_porcento, "popularity"
+)["artists"]
 
 # Remove linhas com nulo apenas nas colunas usadas
 linhas_antes = len(df_unico)
@@ -48,9 +52,10 @@ df_unico = df_unico.dropna(subset=cols_usadas)
 print(f"Linhas removidas: {linhas_antes - len(df_unico)}")
 
 # Metadados para mapear a linha da matriz de volta à faixa
-meta = df_unico[["track_id", "track_name", "artists"]].reset_index(drop=True)
+meta = df_unico[
+    ["track_id", "track_name", "artists", col_language]
+].reset_index(drop=True)
 X = df_unico[cols_usadas].reset_index(drop=True)
-
 
 # Funções (nomeadas, para poderem ser salvas com joblib)
 def bool_para_int(X):
@@ -58,12 +63,19 @@ def bool_para_int(X):
 
 
 def separar_artistas(valor):
-    return [a.strip() for a in str(valor).split(";")]
+    return [a.strip() for a in str(valor).split(";") if a.strip()]
 
 
 def lista_generos(valor):
     # O valor já é uma lista de gêneros
     return list(valor)
+
+vocabulario_artistas = sorted({
+    artista
+    for artistas in artistas_mais_populares
+    for artista in separar_artistas(artistas)
+})
+print("Artistas distintos entre as 5% músicas mais populares:", len(vocabulario_artistas))
 
 
 # Pipeline 1: padronização
@@ -81,13 +93,21 @@ pipeline_generos = Pipeline([
     )),
 ])
 
+pipeline_language = Pipeline([
+    ('onehot', OneHotEncoder(handle_unknown='ignore', sparse_output=False))
+])
+
 # Pipeline 3: multi-hot para artistas separados por ";"
 pipeline_artists = Pipeline([
     ("multihot", CountVectorizer(
         analyzer=separar_artistas,
         binary=True,
-        min_df=20,   # ignora artistas com menos de 20 faixas
+        vocabulary={
+            artista: indice
+            for indice, artista in enumerate(vocabulario_artistas)
+        },
     )),
+    ("svd", TruncatedSVD(n_components=300, random_state=42)),
 ])
 
 pipeline_binarias = Pipeline([
@@ -101,12 +121,14 @@ preprocessador = ColumnTransformer(
         ("binarias", pipeline_binarias, cols_binarias),
         ("generos", pipeline_generos, col_generos),   # string, não lista
         ("artists", pipeline_artists, col_artistas),  # string, não lista
+        ("language", pipeline_language, [col_language]),
     ],
         transformer_weights={
         "padronizar": 1.0,
         "binarias": 1.0,
         "generos": 2.0,
         "artists": 1.5,
+        "language": 3.0,
     },
 )
 
@@ -121,5 +143,5 @@ if hasattr(X_transformado, "toarray"):
 # Monta o DataFrame e gera os CSVs (mesma ordem de linhas nos dois)
 nomes = preprocessador.get_feature_names_out()
 df_processado = pd.DataFrame(X_transformado, columns=nomes)
-df_processado.to_csv("dataset/dataset_processado.csv", index=False)
-meta.to_csv("dataset/dataset_meta.csv", index=False)
+df_processado.to_csv(DATASET_DIR / "dataset_processado.csv", index=False)
+meta.to_csv(DATASET_DIR / "dataset_meta.csv", index=False)

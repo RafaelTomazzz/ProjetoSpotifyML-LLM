@@ -52,7 +52,7 @@ def main() -> None:
     meta = pd.read_csv(DATASET_DIR / "dataset_meta.csv")
     popularidade_por_faixa = (
         pd.read_csv(
-            DATASET_DIR / "dataset.csv",
+            DATASET_DIR / "dataset_com_language.csv",
             usecols=["track_id", "popularity"],
         )
         .drop_duplicates("track_id")

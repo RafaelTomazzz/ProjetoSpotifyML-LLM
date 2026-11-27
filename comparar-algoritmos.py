@@ -2,11 +2,15 @@
 import pandas as pd
 import numpy as np
 import time
+from pathlib import Path
 
 from sklearn.neighbors import NearestNeighbors
 
+BASE_DIR = Path(__file__).resolve().parent
+DATASET_DIR = BASE_DIR / "dataset"
+
 # Carregar dataset
-X = pd.read_csv("dataset/dataset_processado.csv")
+X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
 
 # Configurações do experimento
 algoritmos = ["brute", "kd_tree", "ball_tree"]
