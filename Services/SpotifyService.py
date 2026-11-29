@@ -11,6 +11,20 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+def _print_rate_limit_response(error: HTTPError) -> None:
+    retry_after = error.headers.get("Retry-After") if error.headers else None
+    response_body = error.read().decode("utf-8", errors="replace").strip()
+    print(
+        "Spotify retornou HTTP 429. "
+        f"Retry-After: {retry_after or 'não informado'}",
+        flush=True,
+    )
+    print(
+        f"Resposta da API: {response_body or '(corpo vazio)'}",
+        flush=True,
+    )
+
+
 class SpotifyService:
     def __init__(self):
         self.base_url = os.getenv("SPOTIFY_BASE_URL")
@@ -46,6 +60,8 @@ class SpotifyService:
             with urlopen(request, timeout=10) as response:
                 token_data = json.load(response)
         except HTTPError as error:
+            if error.code == 429:
+                _print_rate_limit_response(error)
             raise RuntimeError(
                 f"A autenticação do Spotify retornou HTTP {error.code}."
             ) from error
@@ -82,6 +98,8 @@ class SpotifyService:
                 with urlopen(request, timeout=10) as response:
                     return json.load(response)
             except HTTPError as error:
+                if error.code == 429:
+                    _print_rate_limit_response(error)
                 if error.code not in retryable_statuses or attempt == 2:
                     raise RuntimeError(
                         f"A API do Spotify retornou HTTP {error.code} "

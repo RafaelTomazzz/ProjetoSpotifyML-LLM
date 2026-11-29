@@ -6,21 +6,13 @@ from sklearn.neighbors import NearestNeighbors
 import time
 
 BASE_DIR = Path(__file__).resolve().parent
-DATASET_DIR = BASE_DIR / "dataset"
+DATASET_DIR = BASE_DIR / "datasets"
 JOBLIBS_DIR = BASE_DIR / "joblibs"
 JOBLIBS_DIR.mkdir(exist_ok=True)
 
-X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
-quantidade_faixas = len(
-    pd.read_csv(DATASET_DIR / "dataset_meta.csv", usecols=["track_id"])
-)
-if len(X) != quantidade_faixas:
-    raise ValueError(
-        "dataset_processado.csv e dataset_meta.csv precisam ter a mesma "
-        "quantidade de linhas."
-    )
+X = pd.read_csv(DATASET_DIR / "songs-processado.csv")
 
-modelo = NearestNeighbors(n_neighbors=10, algorithm='brute', metric='euclidean')
+modelo = NearestNeighbors(n_neighbors=100, algorithm='brute', metric='euclidean')
 
 inicio = time.perf_counter()
 

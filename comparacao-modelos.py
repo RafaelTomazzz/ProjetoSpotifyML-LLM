@@ -7,9 +7,10 @@ from sklearn.metrics.pairwise import euclidean_distances
 
 
 BASE_DIR = Path(__file__).resolve().parent
-DATASET_DIR = BASE_DIR / "dataset"
+DATASET_DIR = BASE_DIR / "datasets"
 JOBLIBS_DIR = BASE_DIR / "joblibs"
 ARQUIVO_RESULTADOS = BASE_DIR / "resultados" / "comparacao_modelos.csv"
+ARQUIVO_DADOS = DATASET_DIR / "songs_language_genres.csv"
 
 K = 10
 PERCENTUAL_POPULAR = 0.01
@@ -17,26 +18,35 @@ SEED = 42
 
 
 def main() -> None:
-    X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
-    meta = pd.read_csv(DATASET_DIR / "dataset_meta.csv")
-    popularidade_por_faixa = (
-        pd.read_csv(
-            DATASET_DIR / "dataset_com_language.csv",
-            usecols=["track_id", "popularity"],
-        )
-        .drop_duplicates("track_id")
-        .set_index("track_id")["popularity"]
+    X = pd.read_csv(
+        DATASET_DIR / "songs-processado.csv",
+        dtype=np.float32,
+    )
+    meta = pd.read_csv(
+        DATASET_DIR / "songs-meta.csv",
+        usecols=["id", "name", "popularity"],
     )
 
     if len(X) != len(meta):
         raise ValueError(
-            "dataset_processado.csv e dataset_meta.csv precisam ter a mesma "
+            "songs-processado.csv e songs-meta.csv precisam ter a mesma "
             "quantidade de linhas e estar na mesma ordem."
         )
 
-    meta["popularity"] = meta["track_id"].map(popularidade_por_faixa)
-    if meta["popularity"].isna().any():
-        raise ValueError("Não foi possível encontrar a popularidade de todas as faixas.")
+    dados_por_faixa = pd.read_csv(
+        ARQUIVO_DADOS,
+        usecols=["id", "artists", "genres", "language"],
+    )
+    if dados_por_faixa["id"].duplicated().any():
+        raise ValueError("Há IDs duplicados em songs_language_genres.csv.")
+
+    dados_por_faixa = dados_por_faixa.set_index("id")
+    for coluna in ("artists", "genres", "language"):
+        meta[coluna] = meta["id"].map(dados_por_faixa[coluna])
+        if meta[coluna].isna().any():
+            raise ValueError(
+                f"Não foi possível encontrar '{coluna}' para todas as faixas."
+            )
 
     modelo_neighbors = joblib.load(JOBLIBS_DIR / "modelo_neighbors.joblib")
     modelo_kmeans = joblib.load(JOBLIBS_DIR / "modelo_kmeans.joblib")
@@ -97,14 +107,15 @@ def main() -> None:
                     {
                         "repeticao": repeticao,
                         "modelo": nome_modelo,
-                        "consulta_track_id": faixa_consulta["track_id"],
-                        "consulta_track_name": faixa_consulta["track_name"],
+                        "consulta_track_id": faixa_consulta["id"],
+                        "consulta_track_name": faixa_consulta["name"],
                         "consulta_artists": faixa_consulta["artists"],
                         "consulta_popularity": int(faixa_consulta["popularity"]),
                         "posicao_recomendacao": posicao,
-                        "recomendacao_track_id": faixa["track_id"],
-                        "recomendacao_track_name": faixa["track_name"],
+                        "recomendacao_track_id": faixa["id"],
+                        "recomendacao_track_name": faixa["name"],
                         "recomendacao_artists": faixa["artists"],
+                        "recomendacao_generos": faixa["genres"],
                         "recomendacao_language": faixa["language"],
                         "distancia": distancia,
                     }

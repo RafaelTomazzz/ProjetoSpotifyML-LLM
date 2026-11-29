@@ -4,3 +4,5 @@ dataset/dataset_meta.csv
 joblibs/modelo_kmeans.joblib
 joblibs/modelo_neighbors.joblib
 joblibs/lid.176.bin
+datasets/*.csv
+resultados/comparacao_modelos.csv

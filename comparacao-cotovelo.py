@@ -8,23 +8,14 @@ from sklearn.metrics import silhouette_score
 from sklearn.metrics.pairwise import euclidean_distances
 
 BASE_DIR = Path(__file__).resolve().parent
-DATASET_DIR = BASE_DIR / "dataset"
+DATASET_DIR = BASE_DIR / "datasets"
 
-X = pd.read_csv(DATASET_DIR / "dataset_processado.csv")
-X = X.loc[:, ~X.columns.str.startswith("artists__")]
-meta = pd.read_csv(DATASET_DIR / "dataset_meta.csv")
-popularidade_por_faixa = (
-    pd.read_csv(
-        DATASET_DIR / "dataset_com_language.csv",
-        usecols=["track_id", "popularity"],
-    )
-    .drop_duplicates("track_id")
-    .set_index("track_id")["popularity"]
-)
+X = pd.read_csv(DATASET_DIR / "songs-processado.csv")
+meta = pd.read_csv(DATASET_DIR / "songs-meta.csv", usecols=["id"])
 
 if len(X) != len(meta):
     raise ValueError(
-        "dataset_processado.csv e dataset_meta.csv precisam ter a mesma "
+        "songs-processado.csv e songs-meta.csv precisam ter a mesma "
         "quantidade de linhas e estar na mesma ordem."
     )
 
@@ -37,7 +28,7 @@ for quantidade in quantidades_clusters:
         n_clusters=quantidade,
         random_state=42,
         n_init=3,
-        max_iter=1000,
+        max_iter=300,
         init="k-means++",
         algorithm="elkan",
     )

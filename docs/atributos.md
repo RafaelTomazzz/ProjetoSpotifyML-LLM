@@ -1,52 +1,64 @@
-track_id (ID da faixa) - Não utilizar
+link - https://www.kaggle.com/datasets/serkantysz/550k-spotify-songs-audio-lyrics-and-genres
 
-artists (artistas na faixa) - **Utilizar**
+**Utilizar - meta**
+id: ID exclusivo da faixa no Spotify.
 
-album_name - Não utilizar
+name: Nome (título) da música.
 
-track_name - Não utilizar
+album_name: Nome do álbum ao qual a música pertence.
 
-popularity - *Discutivel*
+**Utilizar**
+artists: Lista de nomes dos artistas que interpretam a música.
 
-duration_ms (duração em milisegundos) - Não utilizar
+**Utilizar**
+danceability: Medida que indica o quão adequada uma faixa é para dançar (0,0 a 1,0).
 
-explicit (se a musica possui conteudo explito como palavroes ou temas adultos - true || false) - *Discutivel*
+**Utilizar**
+energy: Medida perceptual da intensidade e atividade de uma faixa (0,0 a 1,0).
 
-danceability (quanto uma musica e adequada para dançar - 1 a 0) - **Utilizar**
+key: Tonalidade da música (valor inteiro que corresponde à notação padrão de classes de notas musicais).
 
-energy (intensidade da musica - 1 a 0) - **Utilizar**
+**Utilizar**
+loudness: Volume geral da faixa, medido em decibéis (dB).
 
-key (tonalidade) - *Discutivel mas bem pouco*
+**Utilizar**
+mode: Modalidade da música (1 = escala maior, 0 = escala menor).
 
-Tonalidade	Associação tradicional
-C (Dó maior)	Simplicidade, pureza e clareza
-D (Ré maior)	Brilho, energia e triunfo
-E (Mi maior)	Alegria, luminosidade e intensidade
-F (Fá maior)	Tranquilidade, serenidade e paz
-G (Sol maior)	Alegria, confiança e leveza
-A (Lá maior)	Brilho, entusiasmo e esperança
-B (Si maior)	Intensidade, grandiosidade e dramaticidade
-C minor (Dó menor)	Drama, tristeza e melancolia
-D minor (Ré menor)	Seriedade, introspecção e dramaticidade
-E minor (Mi menor)	Melancolia e contemplação
-A minor (Lá menor)	Nostalgia e introspecçã
+**Utilizar**
+speechiness: Medida da presença de palavras faladas na faixa.
 
-loudness (volume da musica) - *Discutivel mas bem*
+**Utilizar**
+acousticness: Medida de confiança que indica se uma faixa possui características acústicas (0,0 a 1,0).
 
-mode (se a musica esta em escala maior ou menor) - **Utilizar**
+**Utilizar**
+instrumentalness: Predição da probabilidade de uma faixa não possuir vocais.
 
-speechiness (quantidade de palavras faladas) - **Utilizar**
+**Utilizar**
+liveness: Medida que detecta a presença de uma audiência na gravação.
 
-acousticness (quanto mais próximo de 1,0, maior a probabilidade de a faixa possuir características acústicas) - **Utilizar**
+**Utilizar**
+valence: Medida da positividade emocional transmitida pela música (0,0 a 1,0).
 
-instrumentalness (probabilidade de uma musica nao possuir vocais) - **Utilizar**
+**Utilizar**
+tempo: Tempo estimado da música, medido em batidas por minuto (BPM).
 
-liveness (musica ao vivo) - Não utilizar
+duration_ms: Duração da faixa em milissegundos.
 
-valence (positividade da musica) - **Utilizar**
+lyrics: Letra completa da música (obtida por meio do LRCLIB).
 
-tempo (BPM) - **Utilizar**
+**Utilizar**
+year: Ano de lançamento da música.
 
-time_signature (compasso da musica) - Não utilizar
+**Utilizar**
+genre: Gênero musical principal mapeado para uma das 10 categorias padronizadas.
 
-track_genre - **Utilizar**
+popularity: Índice de popularidade da música no Spotify (0 a 100).
+
+total_artist_followers: Soma do número de seguidores de todos os artistas presentes na faixa.
+
+avg_artist_popularity: Média dos índices de popularidade de todos os artistas presentes na faixa.
+
+artist_ids: Lista de IDs dos artistas no Spotify.
+
+**Utilizar**
+niche_genres: Subgêneros específicos associados à música ou aos artistas.
