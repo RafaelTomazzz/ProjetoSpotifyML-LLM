@@ -1,8 +1,6 @@
 dataset/dataset_processado.csv
 dataset/dataset_com_language.csv
 dataset/dataset_meta.csv
-joblibs/modelo_kmeans.joblib
-joblibs/modelo_neighbors.joblib
-joblibs/lid.176.bin
+joblibs/*.joblib
 datasets/*.csv
 resultados/comparacao_modelos.csv

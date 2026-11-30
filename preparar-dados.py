@@ -4,15 +4,19 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import joblib
 from sklearn.compose import ColumnTransformer
 from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, StandardScaler
 
+from model.song import _analisar_itens, _converter_float32
+
 
 BASE_DIR = Path(__file__).resolve().parent
 DATASET_DIR = BASE_DIR / "datasets"
+JOBLIBS_DIR = BASE_DIR / "joblibs"
 COLS_PADRONIZAR = [
     "danceability",
     "energy",
@@ -74,7 +78,7 @@ def _para_lista_de_um(valor):
 def _criar_preprocessador():
     pipeline_padronizar = Pipeline([
         ("conversao_float", FunctionTransformer(
-            lambda valores: valores.astype(np.float32),
+            _converter_float32,
             feature_names_out="one-to-one",
         )),
         ("scaler", StandardScaler()),
@@ -82,7 +86,7 @@ def _criar_preprocessador():
 
     pipeline_artistas = Pipeline([
         ("multihot", CountVectorizer(
-            analyzer=lambda artistas: artistas,
+            analyzer=_analisar_itens,
             binary=True,
             lowercase=False,
             dtype=np.float32,
@@ -92,7 +96,7 @@ def _criar_preprocessador():
 
     pipeline_generos = Pipeline([
         ("multihot", CountVectorizer(
-            analyzer=lambda generos: generos,
+            analyzer=_analisar_itens,
             binary=True,
             lowercase=False,
             dtype=np.float32,
@@ -160,7 +164,7 @@ def preparar_dataframe(df):
     nomes = preprocessador.get_feature_names_out()
     processado = pd.DataFrame(X_transformado, columns=nomes)
 
-    return processado, meta
+    return processado, meta, preprocessador
 
 
 def main():
@@ -178,7 +182,10 @@ def main():
         },
     )
 
-    processado, meta = preparar_dataframe(df)
+    processado, meta, preprocessador = preparar_dataframe(df)
+    JOBLIBS_DIR.mkdir(parents=True, exist_ok=True)
+    joblib.dump(preprocessador, JOBLIBS_DIR / "preprocessador.joblib")
+
     caminho_processado = DATASET_DIR / "songs-processado.csv"
     caminho_meta = DATASET_DIR / "songs-meta.csv"
     processado.to_csv(caminho_processado, index=False)
