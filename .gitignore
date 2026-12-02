@@ -4,3 +4,4 @@ dataset/dataset_meta.csv
 joblibs/*.joblib
 datasets/*.csv
 resultados/comparacao_modelos.csv
+data/*.db
