@@ -9,7 +9,7 @@ pedido e redige a resposta; quem escolhe as faixas é o modelo de Machine Learni
 > **Uso exclusivamente acadêmico.** O dataset não traz áudio nem capas; o player do
 > frontend é demonstrativo.
 
-**Dupla:** Rafael Tomaz de Oliveira Aquino e [NOME DO(A) SEGUNDO(A) AUTOR(A)].
+**Dupla:** Rafael Tomaz de Oliveira Aquino e Murillo Diogo dos Santos Moreira.
 **Disciplina:** Ciência de Dados e Sistemas Inteligentes (CARCDSI), TADS, IFSP Caraguatatuba.
 
 ## Como funciona
