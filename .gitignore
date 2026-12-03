@@ -1,7 +1,10 @@
-dataset/dataset_processado.csv
-dataset/dataset_com_language.csv
-dataset/dataset_meta.csv
-joblibs/*.joblib
-datasets/*.csv
-resultados/comparacao_modelos.csv
-data/*.db
+.env
+.venv/
+node_modules/
+__pycache__/
+*.log
+*.db
+.expo/
+dist/
+api/datasets/
+api/joblibs/
